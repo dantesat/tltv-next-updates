@@ -6,5 +6,5 @@
     "sha256":  "abc5917e40692c2cd4ac525450c58dbf2914cbb3e7bad2a3a9074d31da0962a5",
     "mandatory":  false,
     "notes":  "Mejoras listas.",
-    "rollout":  10
+    "rollout":  100
 }
