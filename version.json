@@ -1,9 +1,9 @@
 {
     "applicationId":  "tv.tltv.next",
-    "versionCode":  125,
-    "versionName":  "0.12.3",
-    "apkUrl":  "https://github.com/dantesat/tltv-next-updates/releases/download/v0.12.3/TLTVNext.apk",
-    "sha256":  "68ea2ee9371d8cbdf5b77e530396acafff7f6c2a1bcc1bd9ca429f7f7fb5706d",
+    "versionCode":  126,
+    "versionName":  "0.12.4",
+    "apkUrl":  "https://github.com/dantesat/tltv-next-updates/releases/download/v0.12.4/TLTVNext.apk",
+    "sha256":  "3536ff84913aa49395a69a92749a0ae340530b795ef4bdd522368a4bb4e405f0",
     "mandatory":  false,
     "notes":  "Mejoras listas.",
     "rollout":  100
