@@ -6,7 +6,7 @@
     "sha256":  "ce8c14ddaafbc1225002d065f0d23921825522b89fe1ba1c3604569ece078fa9",
     "mandatory":  false,
     "notes":  "Mejoras listas.",
-    "rollout":  10,
     "stableVersionName":  "0.12.8",
-    "stableSha256":  "206e4080e43c353adacda700e5ce691f9966537a69c1e8f2639135cffb801cc9"
+    "stableSha256":  "206e4080e43c353adacda700e5ce691f9966537a69c1e8f2639135cffb801cc9",
+    "rollout":  50
 }
