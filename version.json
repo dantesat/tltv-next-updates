@@ -8,5 +8,5 @@
     "notes":  "Mejoras listas.",
     "stableVersionName":  "0.12.12",
     "stableSha256":  "710a3c8ec17ae05fc344cead218e327dcfa9f0ddccf81335d779ef9021fa33d4",
-    "rollout":  50
+    "rollout":  100
 }
