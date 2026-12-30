@@ -1,12 +1,12 @@
 {
     "applicationId":  "tv.tltv.next",
-    "versionCode":  138,
-    "versionName":  "0.12.16",
-    "apkUrl":  "https://sports.tltvplayer.net/apk/v0.12.16/TLTVNext.apk?h=802cde1d",
-    "sha256":  "802cde1d6849ed9222773e9ccb573450dc8afb0d7dc3f5dabf9df1925f7d2e36",
+    "versionCode":  139,
+    "versionName":  "0.12.17",
+    "apkUrl":  "https://sports.tltvplayer.net/apk/v0.12.17/TLTVNext.apk?h=8a779849",
+    "sha256":  "8a77984995926a43fcb2a33144af83542f549509a96d1e6b9c766eb4c8eff615",
     "mandatory":  false,
     "notes":  "Mejoras listas.",
+    "rollout":  10,
     "stableVersionName":  "0.12.15",
-    "stableSha256":  "243b43a62d6e9f71eb3737f28caf17f72cdfc768f1c8976f9c66c29d4136bc53",
-    "rollout":  0
+    "stableSha256":  "243b43a62d6e9f71eb3737f28caf17f72cdfc768f1c8976f9c66c29d4136bc53"
 }
